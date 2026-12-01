@@ -17,6 +17,7 @@ import os
 import re
 import tempfile
 import time
+import sys
 import unittest
 import zipfile
 from unittest import mock
@@ -383,8 +384,13 @@ class StateTest(unittest.TestCase):
         except ImportError:
             self.skipTest("pywin32 is not installed")
         from ledgerferry import extract
+        # tests.test_extract swaps the ACL primitives for plain stand-ins at
+        # import (for its own tests); this test needs the real one.
+        test_extract = sys.modules.get("tests.test_extract")
+        create = (test_extract._REAL_OWNER_ONLY_PRIMITIVES[0] if test_extract
+                  else extract.create_owner_only_dir)
         root = os.path.join(self._tmp.name, "owner-only")
-        extract.create_owner_only_dir(root)
+        create(root)
         folder = me.ensure_folder(root)
         self.assertIs(me.acl_inherited(folder), True)
         # The checker itself tells an ACL of its own apart: the root's is
