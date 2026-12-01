@@ -1,0 +1,192 @@
+# qbXML repeatable complex children (Parent.Child), generated from Intuit's
+# qbXML schema. Do not edit by hand: regenerate it instead.
+#
+# qbxml-version: 18.0
+# source-file: C:\Program Files\Intuit\IDN\Common\tools\validator\qbxml180.xsd
+# source-sha256: 4446ba111c72ee886a387ab5de14a909295b2785661fc54aa17f65597e60222e
+# generated: 2026-11-30
+# pairs: 169
+#
+# One `Parent.Child` pair per line: the complex element Child can occur more
+# than once inside the element Parent, where Parent is reachable from a
+# response (`*Ret`) element. Child's own maxOccurs is above 1 or "unbounded",
+# or a choice/sequence/group around it repeats. Request structures
+# (Add/Mod/Query) are not looked at. The CSV export (csv_export.py) writes
+# each listed pair that occurs in a record as its own child file, so the file
+# set follows the schema and not one company's data; a name that repeats in
+# one parent and is single in another (AccountRef) is split only where it
+# repeats. Regenerate with:
+#
+#   py -3.12 tools\gen_repeatable_names.py <path to qbxml<ver>.xsd>
+#
+# Use the UNPREFIXED qbxml<ver>.xsd of the QuickBooks Desktop SDK
+# (C:\Program Files\Intuit\IDN\Common\tools\validator).
+ARRefundCreditCardRet.DataExtRet
+ARRefundCreditCardRet.RefundAppliedToTxnRet
+AccountRet.DataExtRet
+AppliedToTxnRet.LinkedTxn
+AppliedToTxnRet.TxnLineDetail
+BillPaymentCheckRet.AppliedToTxnRet
+BillPaymentCheckRet.DataExtRet
+BillPaymentCreditCardRet.AppliedToTxnRet
+BillPaymentCreditCardRet.DataExtRet
+BillRet.DataExtRet
+BillRet.ExpenseLineRet
+BillRet.ItemGroupLineRet
+BillRet.ItemLineRet
+BillRet.LinkedTxn
+BillingRateRet.BillingRatePerItemRet
+BuildAssemblyRet.ComponentItemLineRet
+BuildAssemblyRet.DataExtRet
+CategoryAccountMapping.AccountRef
+ChargeRet.DataExtRet
+ChargeRet.LinkedTxn
+CheckRet.DataExtRet
+CheckRet.ExpenseLineRet
+CheckRet.ItemGroupLineRet
+CheckRet.ItemLineRet
+CheckRet.LinkedTxn
+ColDesc.ColTitle
+CompanyRet.DataExtRet
+ContactsRet.AdditionalContactRef
+CreditCardChargeRet.DataExtRet
+CreditCardChargeRet.ExpenseLineRet
+CreditCardChargeRet.ItemGroupLineRet
+CreditCardChargeRet.ItemLineRet
+CreditCardCreditRet.DataExtRet
+CreditCardCreditRet.ExpenseLineRet
+CreditCardCreditRet.ItemGroupLineRet
+CreditCardCreditRet.ItemLineRet
+CreditMemoLineGroupRet.CreditMemoLineRet
+CreditMemoLineGroupRet.DataExtRet
+CreditMemoLineRet.DataExtRet
+CreditMemoRet.CreditMemoLineGroupRet
+CreditMemoRet.CreditMemoLineRet
+CreditMemoRet.DataExtRet
+CreditMemoRet.LinkedTxn
+CustomerRet.AdditionalContactRef
+CustomerRet.AdditionalNotesRet
+CustomerRet.ContactsRet
+CustomerRet.DataExtRet
+CustomerRet.ShipToAddress
+DataRow.ColData
+DepositRet.DataExtRet
+DepositRet.DepositLineRet
+EmployeeDefaultPayrollInfo.Earnings
+EmployeeDefaultPayrollInfo.NonEarnings
+EmployeePayrollInfo.Earnings
+EmployeePayrollInfo.EmployeeDirectDepositAccount
+EmployeePayrollInfo.NonEarnings
+EmployeeRet.AdditionalContactRef
+EmployeeRet.AdditionalNotesRet
+EmployeeRet.DataExtRet
+EmployeeTax.TaxInfo
+EmployeeTaxInfo.EmployeeTax
+EstimateLineGroupRet.DataExtRet
+EstimateLineGroupRet.EstimateLineRet
+EstimateLineRet.DataExtRet
+EstimateRet.DataExtRet
+EstimateRet.EstimateLineGroupRet
+EstimateRet.EstimateLineRet
+EstimateRet.LinkedTxn
+ExpenseLineRet.DataExtRet
+Form1099CategoryAccountMappingRet.CategoryAccountMapping
+InventoryAdjustmentRet.DataExtRet
+InventoryAdjustmentRet.InventoryAdjustmentLineRet
+InvoiceLineGroupRet.DataExtRet
+InvoiceLineGroupRet.InvoiceLineRet
+InvoiceLineRet.DataExtRet
+InvoiceRet.DataExtRet
+InvoiceRet.InvoiceLineGroupRet
+InvoiceRet.InvoiceLineRet
+InvoiceRet.LinkedTxn
+ItemDiscountRet.DataExtRet
+ItemFixedAssetRet.DataExtRet
+ItemGroupLineRet.DataExt
+ItemGroupLineRet.ItemLineRet
+ItemGroupRet.DataExtRet
+ItemGroupRet.ItemGroupLine
+ItemInventoryAssemblyRet.DataExtRet
+ItemInventoryAssemblyRet.ItemInventoryAssemblyLine
+ItemInventoryRet.DataExtRet
+ItemLineRet.DataExtRet
+ItemNonInventoryRet.DataExtRet
+ItemOtherChargeRet.DataExtRet
+ItemPaymentRet.DataExtRet
+ItemReceiptRet.DataExtRet
+ItemReceiptRet.ExpenseLineRet
+ItemReceiptRet.ItemGroupLineRet
+ItemReceiptRet.ItemLineRet
+ItemReceiptRet.LinkedTxn
+ItemSalesTaxGroupRet.DataExtRet
+ItemSalesTaxGroupRet.ItemSalesTaxRef
+ItemSalesTaxRet.DataExtRet
+ItemServiceRet.DataExtRet
+ItemSubtotalRet.DataExtRet
+JournalEntryRet.DataExtRet
+JournalEntryRet.JournalCreditLine
+JournalEntryRet.JournalDebitLine
+LeadContactsRet.AdditionalContactRef
+LeadRet.AdditionalContactRef
+LeadRet.LeadContactsRet
+LeadRet.LocationsRet
+LinkedTxn.TxnLineDetail
+OtherNameRet.DataExtRet
+PaycheckRet.PaycheckLineRet
+PayrollItemAdditionRet.Taxability
+PayrollItemCompanyContributionRet.Taxability
+PayrollItemDeductionRet.Taxability
+PayrollItemTaxRet.RateChange
+PayrollLiabilityAdjustmentRet.PayrollLiabilityAdjustmentLineRet
+PayrollLiabilityCheckRet.PayrollLiabilityCheckLineRet
+PayrollPriorPaymentRet.PayrollPriorPaymentLineRet
+PayrollYearToDateAdjustmentRet.PayrollYearToDateAdjustmentLineRet
+PriceLevelRet.PriceLevelPerItemRet
+PurchaseOrderLineGroupRet.DataExtRet
+PurchaseOrderLineGroupRet.PurchaseOrderLineRet
+PurchaseOrderLineRet.DataExtRet
+PurchaseOrderRet.DataExtRet
+PurchaseOrderRet.LinkedTxn
+PurchaseOrderRet.PurchaseOrderLineGroupRet
+PurchaseOrderRet.PurchaseOrderLineRet
+ReceivePaymentRet.AppliedToTxnRet
+ReceivePaymentRet.DataExtRet
+ReportData.DataRow
+ReportData.SubtotalRow
+ReportData.TextRow
+ReportData.TotalRow
+ReportRet.ColDesc
+SalesOrderLineGroupRet.DataExtRet
+SalesOrderLineGroupRet.SalesOrderLineRet
+SalesOrderLineRet.DataExtRet
+SalesOrderRet.DataExtRet
+SalesOrderRet.LinkedTxn
+SalesOrderRet.SalesOrderLineGroupRet
+SalesOrderRet.SalesOrderLineRet
+SalesReceiptLineGroupRet.DataExtRet
+SalesReceiptLineGroupRet.SalesReceiptLineRet
+SalesReceiptLineRet.DataExtRet
+SalesReceiptRet.DataExtRet
+SalesReceiptRet.SalesReceiptLineGroupRet
+SalesReceiptRet.SalesReceiptLineRet
+SalesTaxPayableRet.SalesTaxPayableLineRet
+SalesTaxPaymentCheckRet.DataExtRet
+SalesTaxPaymentCheckRet.SalesTaxPaymentCheckLineRet
+ShippingDetails.ShippingDetailsLineRet
+SubscribedServices.Service
+SubtotalRow.ColData
+TotalRow.ColData
+TransferInventoryRet.TransferInventoryLineRet
+UnitOfMeasureSetRet.DefaultUnit
+UnitOfMeasureSetRet.RelatedUnit
+VendorCreditRet.DataExtRet
+VendorCreditRet.ExpenseLineRet
+VendorCreditRet.ItemGroupLineRet
+VendorCreditRet.ItemLineRet
+VendorCreditRet.LinkedTxn
+VendorRet.AdditionalContactRef
+VendorRet.AdditionalNotesRet
+VendorRet.ContactsRet
+VendorRet.DataExtRet
+VendorRet.PrefillAccountRef
+WorkersCompCodeRet.RateHistory

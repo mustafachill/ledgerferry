@@ -1,0 +1,143 @@
+# qbXML `*QueryRq` request names, generated from an Intuit operations schema.
+# Do not edit by hand: regenerate it (the command is below) instead.
+#
+# qbxml-version: 18.0
+# source-file: C:\Program Files\Intuit\IDN\Common\tools\validator\qbxmlops180.xsd
+# source-sha256: f6988c1072256fc833030c43f977885fc5db0bb8d6ab00515572bdf9e1597ce9
+# generated: 2026-11-27
+# requests: 110
+#
+# Regenerate, or re-point this list at another schema, with one command
+# (nothing is downloaded; the path is a local file):
+#
+#   py -3.12 tools\gen_schema_names.py <path to qbxmlops<ver>.xsd>
+#
+# Provenance is the three source lines above: `source-file` is the absolute
+# path this list was generated from and `source-sha256` is the digest of that
+# file's bytes, so it equals `Get-FileHash` of the file it names. The
+# authoritative copy of any version ships with Intuit's QuickBooks Desktop
+# SDK (installed under C:\Program Files\Intuit\IDN\Common\tools\
+# validator). Use the UNPREFIXED qbxmlops<ver>.xsd: the SDK's QBA/QBC/QBO/QBU
+# variants are other QuickBooks flavours and stop at 17.0, while the
+# unprefixed file is the base/US schema. Neither schema is committed: they
+# ship under Intuit's developer agreement, so only this generated name list
+# is.
+#
+# Limit of this list, stated plainly: it covers exactly the requests the
+# recorded qbxml-version defines. While that version is lower than the one
+# the QuickBooks host negotiates, a `*QueryRq` introduced after it is not in
+# this list and the coverage gate cannot know it exists -- the list is then a
+# floor, not the contract.
+# Regenerating it from the version the host speaks removes that limit and
+# nothing else needs to change: `schema_coverage.py` reads the version out of
+# this header.
+ARRefundCreditCardQueryRq
+AccountQueryRq
+AccountTaxLineInfoQueryRq
+AgingReportQueryRq
+AlertQueryRq
+BarCodeQueryRq
+BillPaymentCheckQueryRq
+BillPaymentCreditCardQueryRq
+BillQueryRq
+BillToPayQueryRq
+BillingRateQueryRq
+BudgetSummaryReportQueryRq
+BuildAssemblyQueryRq
+ChargeQueryRq
+CheckQueryRq
+ClassQueryRq
+CompanyActivityQueryRq
+CompanyQueryRq
+CreditCardChargeQueryRq
+CreditCardCreditQueryRq
+CreditMemoQueryRq
+CurrencyQueryRq
+CustomDetailReportQueryRq
+CustomSummaryReportQueryRq
+CustomerMsgQueryRq
+CustomerQueryRq
+CustomerTypeQueryRq
+DataEventRecoveryInfoQueryRq
+DataEventSubscriptionQueryRq
+DataExtDefQueryRq
+DateDrivenTermsQueryRq
+DepositQueryRq
+EmployeeDefaultQueryRq
+EmployeeQueryRq
+EntityQueryRq
+EstimateQueryRq
+Form1099CategoryAccountMappingQueryRq
+GeneralDetailReportQueryRq
+GeneralSummaryReportQueryRq
+HostQueryRq
+InventoryAdjustmentQueryRq
+InventorySiteQueryRq
+InvoiceQueryRq
+ItemAssembliesCanBuildQueryRq
+ItemDiscountQueryRq
+ItemFixedAssetQueryRq
+ItemGroupQueryRq
+ItemInventoryAssemblyQueryRq
+ItemInventoryQueryRq
+ItemNonInventoryQueryRq
+ItemOtherChargeQueryRq
+ItemPaymentQueryRq
+ItemQueryRq
+ItemReceiptQueryRq
+ItemSalesTaxGroupQueryRq
+ItemSalesTaxQueryRq
+ItemServiceQueryRq
+ItemSitesQueryRq
+ItemSubtotalQueryRq
+JobReportQueryRq
+JobTypeQueryRq
+JournalEntryQueryRq
+LeadQueryRq
+ListDeletedQueryRq
+OtherNameQueryRq
+PaycheckQueryRq
+PaymentMethodQueryRq
+PayrollDetailReportQueryRq
+PayrollItemNonWageQueryRq
+PayrollItemQueryRq
+PayrollItemWageQueryRq
+PayrollLastPeriodQueryRq
+PayrollLiabilityAdjustmentQueryRq
+PayrollLiabilityCheckQueryRq
+PayrollPriorPaymentQueryRq
+PayrollSummaryReportQueryRq
+PayrollYearToDateAdjustmentQueryRq
+PreferencesQueryRq
+PriceLevelQueryRq
+PurchaseOrderQueryRq
+ReceivePaymentQueryRq
+ReceivePaymentToDepositQueryRq
+SalesOrderQueryRq
+SalesReceiptQueryRq
+SalesRepQueryRq
+SalesTaxCodeQueryRq
+SalesTaxPayableQueryRq
+SalesTaxPaymentCheckQueryRq
+SalesTaxReturnLineQueryRq
+SalesTaxReturnQueryRq
+ShipMethodQueryRq
+StandardTermsQueryRq
+TemplateQueryRq
+TermsQueryRq
+TimeReportQueryRq
+TimeTrackingQueryRq
+ToDoQueryRq
+TransactionQueryRq
+TransferInventoryQueryRq
+TransferQueryRq
+TxnDeletedQueryRq
+UIEventSubscriptionQueryRq
+UIExtensionSubscriptionQueryRq
+UnitOfMeasureSetQueryRq
+VehicleMileageQueryRq
+VehicleQueryRq
+VendorCreditQueryRq
+VendorQueryRq
+VendorTypeQueryRq
+WorkersCompCodeQueryRq

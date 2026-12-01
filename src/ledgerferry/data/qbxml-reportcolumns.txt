@@ -1,0 +1,170 @@
+# qbXML report column and grain values, generated from Intuit's qbXML schema.
+# Do not edit by hand: regenerate it (the command is below) instead.
+#
+# qbxml-version: 18.0
+# source-file: C:\Program Files\Intuit\IDN\Common\tools\validator\qbxmlops180.xsd
+# source-sha256: f6988c1072256fc833030c43f977885fc5db0bb8d6ab00515572bdf9e1597ce9
+# declared-in-file: C:\Program Files\Intuit\IDN\Common\tools\validator\qbxml180.xsd
+# declared-in-sha256: 4446ba111c72ee886a387ab5de14a909295b2785661fc54aa17f65597e60222e
+# generated: 2026-11-27
+# values: 132
+# enumeration: IncludeColumn 75
+# enumeration: SummarizeColumnsBy 28
+# enumeration: SummarizeRowsBy 29
+#
+# Regenerate, or re-point these lists at another schema, with one command.
+# The path is optional: it defaults to the SDK's install path, and nothing is
+# downloaded.
+#
+#   py -3.12 tools\gen_report_names.py [path to qbxmlops<ver>.xsd]
+#
+# Provenance is the four source lines above. `source-file` is the absolute
+# path of the operations schema this list was generated from and
+# `declared-in-file` the absolute path of the schema it includes, which is
+# where the enumerations are actually declared; each sha256 is the digest of
+# that file's BYTES, so it equals `Get-FileHash` of the file it names even
+# though the 18.0 schemas are CRLF. The authoritative copies ship with
+# Intuit's QuickBooks Desktop SDK (installed under C:\Program Files\
+# Intuit\IDN\Common\tools\validator). Use the UNPREFIXED qbxmlops<ver>.xsd:
+# the SDK's QBA/QBC/QBO/QBU variants are other QuickBooks flavours and stop at
+# 17.0, while the unprefixed file is the base/US schema. Neither schema is
+# committed: they ship under Intuit's developer agreement, so only these
+# generated lists are.
+#
+# The `values:` count is this file's integrity check. Line-shape validation
+# alone cannot see a deleted line, so a hand-edited list would silently shrink
+# the set the coverage gate compares against and every gap set would come back
+# empty. `reports.py` reads the count, and the per-enumeration counts above,
+# out of this header and refuses a file that disagrees with itself.
+IncludeColumn Account
+IncludeColumn Aging
+IncludeColumn Amount
+IncludeColumn AmountDifference
+IncludeColumn AverageCost
+IncludeColumn BilledDate
+IncludeColumn BillingStatus
+IncludeColumn CalculatedAmount
+IncludeColumn Class
+IncludeColumn ClearedStatus
+IncludeColumn CostPrice
+IncludeColumn Credit
+IncludeColumn Currency
+IncludeColumn Date
+IncludeColumn Debit
+IncludeColumn DeliveryDate
+IncludeColumn DueDate
+IncludeColumn EstimateActive
+IncludeColumn ExchangeRate
+IncludeColumn FOB
+IncludeColumn IncomeSubjectToTax
+IncludeColumn Invoiced
+IncludeColumn Item
+IncludeColumn ItemDesc
+IncludeColumn LastModifiedBy
+IncludeColumn LatestOrPriorState
+IncludeColumn Memo
+IncludeColumn ModifiedTime
+IncludeColumn Name
+IncludeColumn NameAccountNumber
+IncludeColumn NameAddress
+IncludeColumn NameCity
+IncludeColumn NameContact
+IncludeColumn NameEmail
+IncludeColumn NameFax
+IncludeColumn NamePhone
+IncludeColumn NameState
+IncludeColumn NameZip
+IncludeColumn OpenBalance
+IncludeColumn OriginalAmount
+IncludeColumn PONumber
+IncludeColumn PaidAmount
+IncludeColumn PaidStatus
+IncludeColumn PaidThroughDate
+IncludeColumn PaymentMethod
+IncludeColumn PayrollItem
+IncludeColumn PrintStatus
+IncludeColumn ProgressAmount
+IncludeColumn ProgressPercent
+IncludeColumn Quantity
+IncludeColumn QuantityAvailable
+IncludeColumn QuantityOnHand
+IncludeColumn QuantityOnSalesOrder
+IncludeColumn ReceivedQuantity
+IncludeColumn RefNumber
+IncludeColumn RunningBalance
+IncludeColumn SSNOrTaxID
+IncludeColumn SalesRep
+IncludeColumn SalesTaxCode
+IncludeColumn SerialOrLotNumber
+IncludeColumn ShipDate
+IncludeColumn ShipMethod
+IncludeColumn SourceName
+IncludeColumn SplitAccount
+IncludeColumn TaxLine
+IncludeColumn TaxTableVersion
+IncludeColumn Terms
+IncludeColumn TxnID
+IncludeColumn TxnNumber
+IncludeColumn TxnType
+IncludeColumn UnitPrice
+IncludeColumn UserEdit
+IncludeColumn ValueOnHand
+IncludeColumn WageBase
+IncludeColumn WageBaseTips
+SummarizeColumnsBy Account
+SummarizeColumnsBy BalanceSheet
+SummarizeColumnsBy Class
+SummarizeColumnsBy Customer
+SummarizeColumnsBy CustomerType
+SummarizeColumnsBy Day
+SummarizeColumnsBy Employee
+SummarizeColumnsBy FourWeek
+SummarizeColumnsBy HalfMonth
+SummarizeColumnsBy IncomeStatement
+SummarizeColumnsBy ItemDetail
+SummarizeColumnsBy ItemType
+SummarizeColumnsBy Month
+SummarizeColumnsBy Payee
+SummarizeColumnsBy PaymentMethod
+SummarizeColumnsBy PayrollItemDetail
+SummarizeColumnsBy PayrollYtdDetail
+SummarizeColumnsBy Quarter
+SummarizeColumnsBy SalesRep
+SummarizeColumnsBy SalesTaxCode
+SummarizeColumnsBy ShipMethod
+SummarizeColumnsBy Terms
+SummarizeColumnsBy TotalOnly
+SummarizeColumnsBy TwoWeek
+SummarizeColumnsBy Vendor
+SummarizeColumnsBy VendorType
+SummarizeColumnsBy Week
+SummarizeColumnsBy Year
+SummarizeRowsBy Account
+SummarizeRowsBy BalanceSheet
+SummarizeRowsBy Class
+SummarizeRowsBy Customer
+SummarizeRowsBy CustomerType
+SummarizeRowsBy Day
+SummarizeRowsBy Employee
+SummarizeRowsBy FourWeek
+SummarizeRowsBy HalfMonth
+SummarizeRowsBy IncomeStatement
+SummarizeRowsBy ItemDetail
+SummarizeRowsBy ItemType
+SummarizeRowsBy Month
+SummarizeRowsBy Payee
+SummarizeRowsBy PaymentMethod
+SummarizeRowsBy PayrollItemDetail
+SummarizeRowsBy PayrollYtdDetail
+SummarizeRowsBy Quarter
+SummarizeRowsBy SalesRep
+SummarizeRowsBy SalesTaxCode
+SummarizeRowsBy ShipMethod
+SummarizeRowsBy TaxLine
+SummarizeRowsBy Terms
+SummarizeRowsBy TotalOnly
+SummarizeRowsBy TwoWeek
+SummarizeRowsBy Vendor
+SummarizeRowsBy VendorType
+SummarizeRowsBy Week
+SummarizeRowsBy Year

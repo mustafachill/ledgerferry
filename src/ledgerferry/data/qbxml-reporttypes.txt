@@ -1,0 +1,148 @@
+# qbXML report type values, generated from Intuit's qbXML schema.
+# Do not edit by hand: regenerate it (the command is below) instead.
+#
+# qbxml-version: 18.0
+# source-file: C:\Program Files\Intuit\IDN\Common\tools\validator\qbxmlops180.xsd
+# source-sha256: f6988c1072256fc833030c43f977885fc5db0bb8d6ab00515572bdf9e1597ce9
+# declared-in-file: C:\Program Files\Intuit\IDN\Common\tools\validator\qbxml180.xsd
+# declared-in-sha256: 4446ba111c72ee886a387ab5de14a909295b2785661fc54aa17f65597e60222e
+# generated: 2026-11-27
+# values: 93
+# enumeration: AgingReportType 5
+# enumeration: BudgetSummaryReportType 5
+# enumeration: CustomDetailReportType 1
+# enumeration: CustomSummaryReportType 1
+# enumeration: GeneralDetailReportType 34
+# enumeration: GeneralSummaryReportType 29
+# enumeration: JobReportType 6
+# enumeration: PayrollDetailReportType 5
+# enumeration: PayrollSummaryReportType 3
+# enumeration: TimeReportType 4
+# excluded-empty: JobReportType 1
+#
+# Regenerate, or re-point these lists at another schema, with one command.
+# The path is optional: it defaults to the SDK's install path, and nothing is
+# downloaded.
+#
+#   py -3.12 tools\gen_report_names.py [path to qbxmlops<ver>.xsd]
+#
+# Provenance is the four source lines above. `source-file` is the absolute
+# path of the operations schema this list was generated from and
+# `declared-in-file` the absolute path of the schema it includes, which is
+# where the enumerations are actually declared; each sha256 is the digest of
+# that file's BYTES, so it equals `Get-FileHash` of the file it names even
+# though the 18.0 schemas are CRLF. The authoritative copies ship with
+# Intuit's QuickBooks Desktop SDK (installed under C:\Program Files\
+# Intuit\IDN\Common\tools\validator). Use the UNPREFIXED qbxmlops<ver>.xsd:
+# the SDK's QBA/QBC/QBO/QBU variants are other QuickBooks flavours and stop at
+# 17.0, while the unprefixed file is the base/US schema. Neither schema is
+# committed: they ship under Intuit's developer agreement, so only these
+# generated lists are.
+#
+# The `values:` count is this file's integrity check. Line-shape validation
+# alone cannot see a deleted line, so a hand-edited list would silently shrink
+# the set the coverage gate compares against and every gap set would come back
+# empty. `reports.py` reads the count, and the per-enumeration counts above,
+# out of this header and refuses a file that disagrees with itself.
+#
+# One value is excluded, in the generator and not afterwards:
+# `JobReportType` declares <xsd:enumeration value=""/> -- the empty string --
+# which is a quirk of the schema file and not a report type; QuickBooks has
+# nothing to answer for an empty type element. Excluding it here keeps the
+# `values:` count the integrity check it is meant to be, which excluding it
+# after generation would break. `excluded-empty` above records every
+# enumeration an empty value was dropped from, so a second one cannot appear
+# unnoticed.
+AgingReportType APAgingDetail
+AgingReportType APAgingSummary
+AgingReportType ARAgingDetail
+AgingReportType ARAgingSummary
+AgingReportType CollectionsReport
+BudgetSummaryReportType BalanceSheetBudgetOverview
+BudgetSummaryReportType BalanceSheetBudgetVsActual
+BudgetSummaryReportType ProfitAndLossBudgetOverview
+BudgetSummaryReportType ProfitAndLossBudgetPerformance
+BudgetSummaryReportType ProfitAndLossBudgetVsActual
+CustomDetailReportType CustomTxnDetail
+CustomSummaryReportType CustomSummary
+GeneralDetailReportType 1099Detail
+GeneralDetailReportType AuditTrail
+GeneralDetailReportType BalanceSheetDetail
+GeneralDetailReportType CheckDetail
+GeneralDetailReportType CustomerBalanceDetail
+GeneralDetailReportType DepositDetail
+GeneralDetailReportType EstimatesByJob
+GeneralDetailReportType ExpenseByVendorDetail
+GeneralDetailReportType GeneralLedger
+GeneralDetailReportType IncomeByCustomerDetail
+GeneralDetailReportType IncomeTaxDetail
+GeneralDetailReportType InventoryValuationDetail
+GeneralDetailReportType JobProgressInvoicesVsEstimates
+GeneralDetailReportType Journal
+GeneralDetailReportType MissingChecks
+GeneralDetailReportType OpenInvoices
+GeneralDetailReportType OpenPOs
+GeneralDetailReportType OpenPOsByJob
+GeneralDetailReportType OpenSalesOrderByCustomer
+GeneralDetailReportType OpenSalesOrderByItem
+GeneralDetailReportType PendingSales
+GeneralDetailReportType ProfitAndLossDetail
+GeneralDetailReportType PurchaseByItemDetail
+GeneralDetailReportType PurchaseByVendorDetail
+GeneralDetailReportType SalesByCustomerDetail
+GeneralDetailReportType SalesByItemDetail
+GeneralDetailReportType SalesByRepDetail
+GeneralDetailReportType TxnDetailByAccount
+GeneralDetailReportType TxnListByCustomer
+GeneralDetailReportType TxnListByDate
+GeneralDetailReportType TxnListByVendor
+GeneralDetailReportType UnbilledCostsByJob
+GeneralDetailReportType UnpaidBillsDetail
+GeneralDetailReportType VendorBalanceDetail
+GeneralSummaryReportType BalanceSheetByClass
+GeneralSummaryReportType BalanceSheetPrevYearComp
+GeneralSummaryReportType BalanceSheetStandard
+GeneralSummaryReportType BalanceSheetSummary
+GeneralSummaryReportType CustomerBalanceSummary
+GeneralSummaryReportType ExpenseByVendorSummary
+GeneralSummaryReportType IncomeByCustomerSummary
+GeneralSummaryReportType IncomeTaxSummary
+GeneralSummaryReportType InventoryStockStatusByItem
+GeneralSummaryReportType InventoryStockStatusByVendor
+GeneralSummaryReportType InventoryValuationSummary
+GeneralSummaryReportType InventoryValuationSummaryBySite
+GeneralSummaryReportType LotNumberInStockBySite
+GeneralSummaryReportType PhysicalInventoryWorksheet
+GeneralSummaryReportType ProfitAndLossByClass
+GeneralSummaryReportType ProfitAndLossByJob
+GeneralSummaryReportType ProfitAndLossPrevYearComp
+GeneralSummaryReportType ProfitAndLossStandard
+GeneralSummaryReportType ProfitAndLossYTDComp
+GeneralSummaryReportType PurchaseByItemSummary
+GeneralSummaryReportType PurchaseByVendorSummary
+GeneralSummaryReportType SalesByCustomerSummary
+GeneralSummaryReportType SalesByItemSummary
+GeneralSummaryReportType SalesByRepSummary
+GeneralSummaryReportType SalesTaxLiability
+GeneralSummaryReportType SalesTaxRevenueSummary
+GeneralSummaryReportType SerialNumberInStockBySite
+GeneralSummaryReportType TrialBalance
+GeneralSummaryReportType VendorBalanceSummary
+JobReportType ItemEstimatesVsActuals
+JobReportType ItemProfitability
+JobReportType JobEstimatesVsActualsDetail
+JobReportType JobEstimatesVsActualsSummary
+JobReportType JobProfitabilityDetail
+JobReportType JobProfitabilitySummary
+PayrollDetailReportType EmployeeStateTaxesDetail
+PayrollDetailReportType PayrollItemDetail
+PayrollDetailReportType PayrollReviewDetail
+PayrollDetailReportType PayrollTransactionDetail
+PayrollDetailReportType PayrollTransactionsByPayee
+PayrollSummaryReportType EmployeeEarningsSummary
+PayrollSummaryReportType PayrollLiabilityBalances
+PayrollSummaryReportType PayrollSummary
+TimeReportType TimeByItem
+TimeReportType TimeByJobDetail
+TimeReportType TimeByJobSummary
+TimeReportType TimeByName

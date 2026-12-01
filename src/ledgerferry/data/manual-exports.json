@@ -1,0 +1,172 @@
+{
+  "comment": "The nine things QuickBooks' SDK cannot return, which the user exports by hand (docs/manual-exports.md is the canonical text; keep this file consistent with it). Read by ledgerferry.manualexports. Per file: `name` is the name as the doc writes it, `pattern` the file-name stem it matches (fnmatch, any case), `extensions` the accepted ones, `min` how many good files are needed (0: optional), `recommend` how many are advised, `title_words` the words an .xlsx of this report holds (any one of them) and `kind` what it is called when they are missing.",
+  "version": 1,
+  "items": [
+    {
+      "id": "verify-data",
+      "number": 1,
+      "title": "Verify Data result",
+      "why": "It is the only check that the company file itself is consistent: if the file is damaged, an extract can look incomplete when it is the file that is incomplete.",
+      "where": "File → Utilities → Verify Data",
+      "steps": [
+        "In QuickBooks choose File → Utilities → Verify Data. It only reads the file and can take several minutes on a large file.",
+        "When the message appears at the end, take a screenshot of it: press Win + Shift + S and select the message, then click the notification that appears and click Save (or open the Snipping Tool, take the screenshot there and click Save). Save it as 01-verify-data.png in the manual-exports folder. \"QuickBooks detected no problems with your data\" means the file is fine.",
+        "Only if it reports a problem: copy the QBWin.log file it names into the folder as 01-qbwin.log, and decide with your accountant how to proceed."
+      ],
+      "warnings": [
+        "Do not run Rebuild Data on your only copy: Rebuild changes the file and cannot be undone."
+      ],
+      "files": [
+        {"name": "01-verify-data.png", "pattern": "01-verify-data", "extensions": [".png"], "min": 1},
+        {"name": "01-qbwin.log", "pattern": "01-qbwin", "extensions": [".log", ".txt"], "min": 0}
+      ]
+    },
+    {
+      "id": "audit-trail",
+      "number": 2,
+      "title": "Audit Trail report (Excel)",
+      "why": "It shows who changed what, and when; LedgerFerry also reads the Audit Trail through the SDK, and this copy lets you compare the two.",
+      "where": "Reports → Accountant & Taxes → Audit Trail",
+      "steps": [
+        "In QuickBooks open Reports → Accountant & Taxes → Audit Trail.",
+        "Set the date range to All (the default shows only recent days).",
+        "Click Excel → Create New Worksheet → Export, and save it as 02-audit-trail.xlsx in the manual-exports folder.",
+        "If Excel warns that the report is larger than 1,048,576 rows, split the date range in two and save two files, 02-audit-trail-a.xlsx and 02-audit-trail-b.xlsx."
+      ],
+      "warnings": [],
+      "files": [
+        {"name": "02-audit-trail.xlsx", "pattern": "02-audit-trail*", "extensions": [".xlsx"], "min": 1,
+         "title_words": ["Audit Trail"], "kind": "the Audit Trail report"}
+      ]
+    },
+    {
+      "id": "memorized-transactions",
+      "number": 3,
+      "title": "Memorized Transaction List",
+      "why": "Recurring invoices, bills and journal entries: the extract holds the transactions they created, but the SDK cannot return the rule itself (template, frequency, next date).",
+      "where": "Lists → Memorized Transaction List (or Reports → List → Memorized Transaction Listing)",
+      "steps": [
+        "In QuickBooks open Lists → Memorized Transaction List.",
+        "Choose Memorized Transaction → Print List → Preview → Save as PDF, and save it as 03-memorized-transactions.pdf in the manual-exports folder.",
+        "Or: Reports → List → Memorized Transaction Listing gives the same list with an Excel button; save it as 03-memorized-transactions.xlsx.",
+        "If the list is empty, click Mark as not needed / empty and note that: it is also a result."
+      ],
+      "warnings": [],
+      "files": [
+        {"name": "03-memorized-transactions.xlsx", "pattern": "03-memorized-transactions", "extensions": [".xlsx", ".pdf"],
+         "min": 1, "title_words": ["Memorized"], "kind": "the Memorized Transaction List"}
+      ]
+    },
+    {
+      "id": "form-templates",
+      "number": 4,
+      "title": "Printed form templates",
+      "why": "The SDK returns a template's name and type, not its layout (fields, logo, columns, footer text).",
+      "where": "For each template you use: open one existing transaction that uses it → Print → Preview → Save as PDF",
+      "steps": [
+        "For each template you actually use (typically invoice, sales order, purchase order), open one existing transaction that uses it.",
+        "Note the template name shown in the Template drop-down.",
+        "Choose Print → Preview → Save as PDF, and save it as 04-template-invoice.pdf, 04-template-salesorder.pdf or 04-template-purchaseorder.pdf in the manual-exports folder.",
+        "Write 04-template-names.txt with one line per PDF: which template it shows."
+      ],
+      "warnings": [
+        "Do not save anything: if QuickBooks asks whether to save changes, answer No."
+      ],
+      "files": [
+        {"name": "04-template-invoice.pdf", "pattern": "04-template-*", "extensions": [".pdf"], "min": 1},
+        {"name": "04-template-names.txt", "pattern": "04-template-names", "extensions": [".txt"], "min": 1}
+      ],
+      "also_named": ["04-template-salesorder.pdf", "04-template-purchaseorder.pdf"]
+    },
+    {
+      "id": "lead-center",
+      "number": 5,
+      "title": "Lead Center",
+      "why": "In some editions or setups QuickBooks refuses the SDK's lead request (status 3231); if it did, check here whether there are leads at all.",
+      "where": "Company → Lead Center",
+      "steps": [
+        "In QuickBooks open Company → Lead Center.",
+        "Take a screenshot of the window (or of the message if it does not open) as in item 1 (Win + Shift + S, then click the notification and Save) and save it as 05-lead-center.png in the manual-exports folder.",
+        "Write 05-lead-center.txt with one line: whether it opens (yes/no) and how many leads it lists."
+      ],
+      "warnings": [],
+      "files": [
+        {"name": "05-lead-center.png", "pattern": "05-lead-center", "extensions": [".png"], "min": 1},
+        {"name": "05-lead-center.txt", "pattern": "05-lead-center", "extensions": [".txt"], "min": 1}
+      ],
+      "condition": "lead_refused"
+    },
+    {
+      "id": "users",
+      "number": 6,
+      "title": "Users and roles",
+      "why": "Needed to set up permissions in the new system; the SDK has no query for users or roles.",
+      "where": "Company → Set Up Users and Passwords → Set Up Users (only the company's admin can open it)",
+      "steps": [
+        "In QuickBooks open Company → Set Up Users and Passwords → Set Up Users.",
+        "Write 06-users.txt in the manual-exports folder with one line per user: name — role."
+      ],
+      "warnings": [
+        "Never write down passwords or password hints."
+      ],
+      "files": [
+        {"name": "06-users.txt", "pattern": "06-users", "extensions": [".txt"], "min": 1}
+      ]
+    },
+    {
+      "id": "cash-flows",
+      "number": 7,
+      "title": "Statement of Cash Flows (Excel)",
+      "why": "This report is not among the SDK's report types; the data behind it is extracted, so the exported report is a reference to compare a rebuilt statement against.",
+      "where": "Reports → Company & Financial → Statement of Cash Flows",
+      "steps": [
+        "In QuickBooks open Reports → Company & Financial → Statement of Cash Flows.",
+        "Set the dates to one whole fiscal year (your fiscal year starts in the month shown in Company → My Company).",
+        "Click Excel → Create New Worksheet → Export, and save it as 07-cashflow-FY<year>.xlsx (for example 07-cashflow-FY2025.xlsx) in the manual-exports folder.",
+        "Repeat for the last three fiscal years: at least one is needed, three are recommended."
+      ],
+      "warnings": [],
+      "files": [
+        {"name": "07-cashflow-FY<year>.xlsx", "pattern": "07-cashflow-FY*", "extensions": [".xlsx"], "min": 1,
+         "recommend": 3, "title_words": ["Statement of Cash Flows", "Cash Flows"],
+         "kind": "a Statement of Cash Flows"}
+      ]
+    },
+    {
+      "id": "reconciliations",
+      "number": 8,
+      "title": "Bank and credit card reconciliation history",
+      "why": "The SDK says whether each transaction is cleared, but not the reconciliations themselves (statement date, ending balance, difference), and you need the last one to continue reconciling in the new system.",
+      "where": "Reports → Banking → Previous Reconciliation",
+      "steps": [
+        "In QuickBooks open Reports → Banking → Previous Reconciliation.",
+        "For each bank and credit card account, pick the most recent reconciliation and tick both Summary and Detail.",
+        "Click Display → Excel and save it as 08-reconciliation-<account>.xlsx (for example 08-reconciliation-checking.xlsx) in the manual-exports folder.",
+        "With many accounts, the last reconciliation date and statement ending balance per account is the minimum."
+      ],
+      "warnings": [
+        "Only run the report: do not open, undo or change any reconciliation."
+      ],
+      "files": [
+        {"name": "08-reconciliation-<account>.xlsx", "pattern": "08-reconciliation-*", "extensions": [".xlsx"], "min": 1,
+         "title_words": ["Reconciliation"], "kind": "a reconciliation report"}
+      ]
+    },
+    {
+      "id": "memorized-reports",
+      "number": 9,
+      "title": "Memorized reports",
+      "why": "The reports the company set up itself (columns, filters, grouping): the SDK runs reports but cannot list saved report definitions.",
+      "where": "Reports → Memorized Reports → Memorized Report List",
+      "steps": [
+        "In QuickBooks open Reports → Memorized Reports → Memorized Report List.",
+        "Choose Memorized Report → Print List → Preview → Save as PDF, and save it as 09-memorized-reports.pdf in the manual-exports folder.",
+        "If the list is empty, click Mark as not needed / empty and note that."
+      ],
+      "warnings": [],
+      "files": [
+        {"name": "09-memorized-reports.pdf", "pattern": "09-memorized-reports", "extensions": [".pdf"], "min": 1}
+      ]
+    }
+  ]
+}

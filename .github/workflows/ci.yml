@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python 3.12 (64-bit)
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12.10"
+          architecture: x64
+
+      # The same pinned, hash-checked tools and install as the release build.
+      - name: Install the pinned build tools
+        # A block scalar: `:all: ` is a mapping value in a plain YAML scalar.
+        run: |
+          python -m pip install --require-hashes --only-binary=:all: -r packaging/requirements-build.txt
+
+      - name: Install the package
+        run: python -m pip install --no-build-isolation -e .
+
+      - name: Run the tests
+        run: python -m unittest discover -s tests -t .

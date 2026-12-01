@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+/build/
+/dist/
+.venv/
+*.egg-info/
+
+# QuickBooks company files and their sidecars never enter git (any case).
+*.[Qq][Bb][WwBbMmXx]
+*.[Tt][Ll][Gg]
+*.[Nn][Dd]
+*.[Aa][Dd][Rr]
+*.[Ii][Ii][Ff]
+.venv-build/
